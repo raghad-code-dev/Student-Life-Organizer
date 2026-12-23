@@ -1,0 +1,6 @@
+out/
+*.class
+.vscode/
+
+data/*.txt
+!data/.gitkeep

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Life Organizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <h2>Student Life</h2>
+        <p class="logo-subtitle">Organizer</p>
+
+        <nav>
+            <a href="index.html" class="active">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="events.html">Academic Events</a>
+            <a href="schedule.html">My Schedule</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Stay organized, stay focused.
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="top-header">
+            <div>
+                <p class="welcome">WELCOME BACK!</p>
+                <h1>My Dashboard</h1>
+                <p class="subtitle">
+                    Keep track of your academic journey.
+                </p>
+            </div>
+
+            <div class="date-box">
+                Student Life Organizer
+            </div>
+        </header>
+
+        <!-- Summary Cards -->
+        <section class="summary-cards">
+
+            <div class="summary-card">
+                <p>Total Tasks</p>
+                <h2 id="totalTasks">0</h2>
+                <span>All your tasks</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Completed</p>
+                <h2 id="completedTasks">0</h2>
+                <span>Tasks finished</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Pending</p>
+                <h2 id="pendingTasks">0</h2>
+                <span>Tasks remaining</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Academic Events</p>
+                <h2 id="totalEvents">0</h2>
+                <span>Upcoming events</span>
+            </div>
+
+        </section>
+
+        <!-- Upcoming Activities -->
+        <section class="content-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Upcoming Activities</h2>
+                    <p>Your next academic activities.</p>
+                </div>
+
+                <button class="primary-btn" onclick="window.location.href='tasks.html'">
+                    + Add Activity
+                </button>
+            </div>
+
+            <div id="upcomingActivities" class="task-list">
+
+                <div class="empty-state">
+                    <h3>Loading activities...</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Progress Chart -->
+        <section class="content-section progress-section">
+
+            <h2>My Progress</h2>
+            <p>Your academic progress.</p>
+
+            <div class="progress-placeholder">
+
+                <div class="progress-overview">
+                    <div>
+                        <h3>Task Statistics</h3>
+                        <p>Completed and pending tasks overview.</p>
+                    </div>
+
+                    <div id="progressText" class="progress-percentage">
+                        0% Completed
+                    </div>
+                </div>
+
+                <!-- Overall Progress -->
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill">
+                    </div>
+                </div>
+
+                <!-- Vertical Bar Chart -->
+                <div class="chart-container">
+
+                    <div class="chart-item">
+
+                        <strong id="completedChartCount">0</strong>
+
+                        <div class="chart-track">
+                            <div id="completedChartBar" class="chart-fill completed-fill">
+                            </div>
+                        </div>
+
+                        <span>Completed</span>
+
+                    </div>
+
+                    <div class="chart-item">
+
+                        <strong id="pendingChartCount">0</strong>
+
+                        <div class="chart-track">
+                            <div id="pendingChartBar" class="chart-fill pending-fill">
+                            </div>
+                        </div>
+
+                        <span>Pending</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
